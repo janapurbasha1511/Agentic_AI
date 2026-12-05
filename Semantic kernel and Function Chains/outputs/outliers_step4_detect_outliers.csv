@@ -1,0 +1,3 @@
+order_id,order_date,area,item,category,quantity,unit_price,delivery_minutes,revenue
+ORD0010,2026-11-24,New Town,Rice 5kg,Staples,5.0,320.0,25.0,1600.0
+ORD0139,2026-11-30,Garia,Rice 5kg,Staples,5.0,320.0,42.0,1600.0

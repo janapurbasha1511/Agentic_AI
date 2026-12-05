@@ -1,0 +1,3 @@
+order_id,order_date,area,item,category,quantity,unit_price,delivery_minutes
+A1,2026-11-01,Garia,Milk 1L,Dairy,2,66,30
+A2,2026-11-02,Behala,Eggs 12,Dairy,1,90,

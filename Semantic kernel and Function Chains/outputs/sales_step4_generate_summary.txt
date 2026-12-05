@@ -1,0 +1,19 @@
+GROCERY ORDER SUMMARY
+Valid orders: 187
+Total revenue: Rs 81,381
+Average order value: Rs 435.19
+Average delivery time: 38.1 min
+Top item by revenue: Tea 500g
+
+Revenue by area:
+  Behala: Rs 18,550
+  New Town: Rs 18,351
+  Dum Dum: Rs 15,787
+  Salt Lake: Rs 15,146
+  Garia: Rs 13,547
+
+Revenue by category:
+  Staples: Rs 46,200
+  Beverages: Rs 19,680
+  Dairy: Rs 10,476
+  Vegetables: Rs 5,025

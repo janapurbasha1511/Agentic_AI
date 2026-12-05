@@ -1,0 +1,188 @@
+order_id,order_date,area,item,category,quantity,unit_price,delivery_minutes
+ORD0001,2026-11-01,Garia,Atta 5kg,Staples,2.0,260.0,32.0
+ORD0002,2026-11-24,Salt Lake,Milk 1L,Dairy,5.0,66.0,23.0
+ORD0003,2026-11-02,Salt Lake,Onion 1kg,Vegetables,1.0,45.0,31.0
+ORD0004,2026-11-17,Dum Dum,Eggs 12,Dairy,1.0,90.0,53.0
+ORD0005,2026-11-23,Dum Dum,Eggs 12,Dairy,4.0,90.0,32.0
+ORD0006,2026-11-19,Garia,Tea 500g,Beverages,1.0,240.0,28.0
+ORD0007,2026-11-11,Garia,Onion 1kg,Vegetables,2.0,45.0,31.0
+ORD0008,2026-11-04,Salt Lake,Potato 1kg,Vegetables,4.0,30.0,24.0
+ORD0009,2026-11-28,Garia,Potato 1kg,Vegetables,5.0,30.0,34.0
+ORD0010,2026-11-24,New Town,Rice 5kg,Staples,5.0,320.0,25.0
+ORD0011,2026-11-03,Dum Dum,Onion 1kg,Vegetables,3.0,45.0,58.0
+ORD0012,2026-11-19,Behala,Potato 1kg,Vegetables,1.0,30.0,20.0
+ORD0013,2026-11-25,Garia,Eggs 12,Dairy,1.0,90.0,32.0
+ORD0014,2026-11-13,Garia,Atta 5kg,Staples,4.0,260.0,58.0
+ORD0015,2026-11-06,Garia,Potato 1kg,Vegetables,3.0,30.0,31.0
+ORD0016,2026-11-23,Salt Lake,Mustard Oil 1L,Staples,5.0,180.0,58.0
+ORD0017,2026-11-18,Behala,Milk 1L,Dairy,2.0,66.0,47.0
+ORD0019,2026-11-08,Salt Lake,Rice 5kg,Staples,3.0,320.0,43.0
+ORD0020,2026-11-03,Behala,Mustard Oil 1L,Staples,5.0,180.0,38.0
+ORD0021,2026-11-21,New Town,Eggs 12,Dairy,4.0,90.0,59.0
+ORD0022,2026-11-05,Garia,Tea 500g,Beverages,2.0,240.0,33.0
+ORD0023,2026-11-24,Dum Dum,Mustard Oil 1L,Staples,4.0,180.0,55.0
+ORD0024,2026-11-12,Behala,Onion 1kg,Vegetables,2.0,45.0,50.0
+ORD0025,2026-11-03,Salt Lake,Tea 500g,Beverages,1.0,240.0,27.0
+ORD0026,2026-11-26,New Town,Milk 1L,Dairy,5.0,66.0,22.0
+ORD0027,2026-11-13,Dum Dum,Onion 1kg,Vegetables,4.0,45.0,51.0
+ORD0028,2026-11-18,Salt Lake,Mustard Oil 1L,Staples,1.0,180.0,52.0
+ORD0029,2026-11-25,Garia,Mustard Oil 1L,Staples,1.0,180.0,36.0
+ORD0032,2026-11-05,Garia,Eggs 12,Dairy,2.0,90.0,52.0
+ORD0033,2026-11-20,Garia,Rice 5kg,Staples,4.0,320.0,19.0
+ORD0034,2026-11-30,Garia,Atta 5kg,Staples,3.0,260.0,33.0
+ORD0036,2026-11-27,Salt Lake,Tea 500g,Beverages,5.0,240.0,26.0
+ORD0037,2026-11-22,New Town,Milk 1L,Dairy,5.0,66.0,28.0
+ORD0038,2026-11-17,Dum Dum,Mustard Oil 1L,Staples,4.0,180.0,31.0
+ORD0039,2026-11-23,Garia,Eggs 12,Dairy,4.0,90.0,60.0
+ORD0041,2026-11-08,Salt Lake,Eggs 12,Dairy,3.0,90.0,19.0
+ORD0042,2026-11-19,Behala,Eggs 12,Dairy,1.0,90.0,22.0
+ORD0043,2026-11-08,Salt Lake,Rice 5kg,Staples,1.0,320.0,39.0
+ORD0044,2026-11-17,Behala,Atta 5kg,Staples,3.0,260.0,60.0
+ORD0045,2026-11-07,Dum Dum,Tea 500g,Beverages,2.0,240.0,54.0
+ORD0046,2026-11-08,New Town,Tea 500g,Beverages,4.0,240.0,30.0
+ORD0047,2026-11-04,New Town,Atta 5kg,Staples,3.0,260.0,45.0
+ORD0048,2026-11-15,Salt Lake,Onion 1kg,Vegetables,1.0,45.0,21.0
+ORD0049,2026-11-24,Garia,Onion 1kg,Vegetables,1.0,45.0,33.0
+ORD0050,2026-11-07,Dum Dum,Eggs 12,Dairy,4.0,90.0,26.0
+ORD0051,2026-11-06,Garia,Onion 1kg,Vegetables,4.0,45.0,33.0
+ORD0052,2026-11-15,Dum Dum,Atta 5kg,Staples,1.0,260.0,21.0
+ORD0053,2026-11-03,Behala,Rice 5kg,Staples,2.0,320.0,44.0
+ORD0054,2026-11-16,Behala,Tea 500g,Beverages,4.0,240.0,21.0
+ORD0055,2026-11-13,Salt Lake,Milk 1L,Dairy,4.0,66.0,34.0
+ORD0056,2026-11-10,New Town,Tea 500g,Beverages,5.0,240.0,60.0
+ORD0057,2026-11-05,Behala,Tea 500g,Beverages,3.0,240.0,31.0
+ORD0058,2026-11-19,Dum Dum,Rice 5kg,Staples,1.0,320.0,38.0
+ORD0059,2026-11-02,Dum Dum,Rice 5kg,Staples,4.0,320.0,50.0
+ORD0060,2026-11-02,Dum Dum,Milk 1L,Dairy,1.0,66.0,29.0
+ORD0061,2026-11-20,Salt Lake,Atta 5kg,Staples,2.0,260.0,43.0
+ORD0062,2026-11-29,Dum Dum,Atta 5kg,Staples,2.0,260.0,55.0
+ORD0063,2026-11-20,Salt Lake,Rice 5kg,Staples,4.0,320.0,36.0
+ORD0064,2026-11-30,Garia,Potato 1kg,Vegetables,2.0,30.0,60.0
+ORD0065,2026-11-08,Garia,Potato 1kg,Vegetables,4.0,30.0,26.0
+ORD0066,2026-11-15,Garia,Mustard Oil 1L,Staples,1.0,180.0,18.0
+ORD0067,2026-11-20,Dum Dum,Tea 500g,Beverages,1.0,240.0,22.0
+ORD0068,2026-11-17,Garia,Eggs 12,Dairy,2.0,90.0,40.0
+ORD0069,2026-11-29,Behala,Atta 5kg,Staples,3.0,260.0,36.0
+ORD0070,2026-11-15,Dum Dum,Milk 1L,Dairy,3.0,66.0,36.0
+ORD0072,2026-11-29,Behala,Atta 5kg,Staples,3.0,260.0,25.0
+ORD0073,2026-11-24,Dum Dum,Atta 5kg,Staples,2.0,260.0,35.0
+ORD0074,2026-11-20,Behala,Mustard Oil 1L,Staples,3.0,180.0,31.0
+ORD0076,2026-11-21,New Town,Atta 5kg,Staples,3.0,260.0,20.0
+ORD0077,2026-11-11,Behala,Rice 5kg,Staples,3.0,320.0,28.0
+ORD0078,2026-11-18,New Town,Tea 500g,Beverages,5.0,240.0,18.0
+ORD0079,2026-11-03,Behala,Atta 5kg,Staples,5.0,260.0,20.0
+ORD0080,2026-11-19,Dum Dum,Potato 1kg,Vegetables,2.0,30.0,45.0
+ORD0081,2026-11-02,Garia,Milk 1L,Dairy,3.0,66.0,20.0
+ORD0082,2026-11-07,Behala,Potato 1kg,Vegetables,1.0,30.0,40.0
+ORD0083,2026-11-20,Behala,Onion 1kg,Vegetables,2.0,45.0,28.0
+ORD0084,2026-11-29,New Town,Milk 1L,Dairy,1.0,66.0,29.0
+ORD0085,2026-11-26,New Town,Potato 1kg,Vegetables,2.0,30.0,35.0
+ORD0086,2026-11-26,Salt Lake,Milk 1L,Dairy,4.0,66.0,20.0
+ORD0087,2026-11-08,Behala,Tea 500g,Beverages,4.0,240.0,40.0
+ORD0088,2026-11-27,Behala,Mustard Oil 1L,Staples,2.0,180.0,19.0
+ORD0089,2026-11-13,Garia,Eggs 12,Dairy,3.0,90.0,22.0
+ORD0090,2026-11-12,Dum Dum,Mustard Oil 1L,Staples,4.0,180.0,52.0
+ORD0091,2026-11-01,Salt Lake,Potato 1kg,Vegetables,3.0,30.0,29.0
+ORD0092,2026-11-02,Salt Lake,Mustard Oil 1L,Staples,5.0,180.0,45.0
+ORD0093,2026-11-24,Garia,Potato 1kg,Vegetables,4.0,30.0,56.0
+ORD0094,2026-11-13,Dum Dum,Atta 5kg,Staples,2.0,260.0,34.0
+ORD0095,2026-11-23,New Town,Rice 5kg,Staples,1.0,320.0,51.0
+ORD0096,2026-11-12,New Town,Eggs 12,Dairy,1.0,90.0,60.0
+ORD0097,2026-11-20,Garia,Potato 1kg,Vegetables,1.0,30.0,37.0
+ORD0098,2026-11-22,New Town,Mustard Oil 1L,Staples,3.0,180.0,43.0
+ORD0099,2026-11-18,Behala,Mustard Oil 1L,Staples,2.0,180.0,44.0
+ORD0100,2026-11-22,Behala,Onion 1kg,Vegetables,5.0,45.0,54.0
+ORD0101,2026-11-13,Dum Dum,Mustard Oil 1L,Staples,1.0,180.0,37.0
+ORD0102,2026-11-07,New Town,Mustard Oil 1L,Staples,5.0,180.0,56.0
+ORD0103,2026-11-15,New Town,Potato 1kg,Vegetables,4.0,30.0,31.0
+ORD0104,2026-11-26,Behala,Tea 500g,Beverages,1.0,240.0,36.0
+ORD0105,2026-11-03,Behala,Potato 1kg,Vegetables,3.0,30.0,32.0
+ORD0106,2026-11-05,Salt Lake,Eggs 12,Dairy,1.0,90.0,33.0
+ORD0107,2026-11-20,Salt Lake,Tea 500g,Beverages,4.0,240.0,36.0
+ORD0108,2026-11-23,New Town,Eggs 12,Dairy,4.0,90.0,43.0
+ORD0109,2026-11-05,Salt Lake,Eggs 12,Dairy,1.0,90.0,45.0
+ORD0110,2026-11-06,Dum Dum,Eggs 12,Dairy,4.0,90.0,21.0
+ORD0111,2026-11-30,Salt Lake,Eggs 12,Dairy,4.0,90.0,26.0
+ORD0112,2026-11-22,Dum Dum,Tea 500g,Beverages,5.0,240.0,56.0
+ORD0113,2026-11-25,New Town,Potato 1kg,Vegetables,5.0,30.0,50.0
+ORD0114,2026-11-27,Dum Dum,Onion 1kg,Vegetables,4.0,45.0,28.0
+ORD0115,2026-11-15,Garia,Tea 500g,Beverages,2.0,240.0,58.0
+ORD0116,2026-11-25,Dum Dum,Mustard Oil 1L,Staples,4.0,180.0,58.0
+ORD0117,2026-11-09,New Town,Eggs 12,Dairy,1.0,90.0,36.0
+ORD0118,2026-11-09,Garia,Eggs 12,Dairy,3.0,90.0,52.0
+ORD0120,2026-11-23,Behala,Milk 1L,Dairy,1.0,66.0,44.0
+ORD0121,2026-11-11,Dum Dum,Onion 1kg,Vegetables,4.0,45.0,36.0
+ORD0122,2026-11-07,New Town,Rice 5kg,Staples,4.0,320.0,55.0
+ORD0123,2026-11-28,Dum Dum,Rice 5kg,Staples,4.0,320.0,48.0
+ORD0124,2026-11-12,Garia,Rice 5kg,Staples,4.0,320.0,36.0
+ORD0125,2026-11-16,Behala,Eggs 12,Dairy,3.0,90.0,45.0
+ORD0126,2026-11-01,New Town,Tea 500g,Beverages,3.0,240.0,60.0
+ORD0127,2026-11-24,Behala,Onion 1kg,Vegetables,4.0,45.0,26.0
+ORD0129,2026-11-03,New Town,Rice 5kg,Staples,2.0,320.0,47.0
+ORD0130,2026-11-02,Garia,Milk 1L,Dairy,4.0,66.0,38.0
+ORD0132,2026-11-25,New Town,Mustard Oil 1L,Staples,3.0,180.0,23.0
+ORD0133,2026-11-01,Dum Dum,Tea 500g,Beverages,1.0,240.0,40.0
+ORD0134,2026-11-21,Salt Lake,Eggs 12,Dairy,1.0,90.0,19.0
+ORD0135,2026-11-07,Salt Lake,Eggs 12,Dairy,5.0,90.0,27.0
+ORD0136,2026-11-05,New Town,Eggs 12,Dairy,1.0,90.0,54.0
+ORD0137,2026-11-15,Garia,Eggs 12,Dairy,3.0,90.0,28.0
+ORD0138,2026-11-25,Behala,Atta 5kg,Staples,3.0,260.0,24.0
+ORD0139,2026-11-30,Garia,Rice 5kg,Staples,5.0,320.0,42.0
+ORD0140,2026-11-23,Behala,Onion 1kg,Vegetables,1.0,45.0,55.0
+ORD0141,2026-11-04,Garia,Eggs 12,Dairy,5.0,90.0,25.0
+ORD0142,2026-11-12,Dum Dum,Rice 5kg,Staples,4.0,320.0,60.0
+ORD0143,2026-11-03,Dum Dum,Potato 1kg,Vegetables,3.0,30.0,18.0
+ORD0144,2026-11-27,New Town,Onion 1kg,Vegetables,1.0,45.0,45.0
+ORD0145,2026-11-21,New Town,Potato 1kg,Vegetables,2.0,30.0,45.0
+ORD0146,2026-11-24,Dum Dum,Milk 1L,Dairy,3.0,66.0,57.0
+ORD0147,2026-11-15,New Town,Tea 500g,Beverages,5.0,240.0,35.0
+ORD0148,2026-11-28,Behala,Potato 1kg,Vegetables,1.0,30.0,35.0
+ORD0149,2026-11-08,New Town,Tea 500g,Beverages,5.0,240.0,57.0
+ORD0150,2026-11-11,Salt Lake,Onion 1kg,Vegetables,4.0,45.0,38.0
+ORD0151,2026-11-16,Behala,Milk 1L,Dairy,3.0,66.0,34.0
+ORD0152,2026-11-09,Dum Dum,Potato 1kg,Vegetables,3.0,30.0,53.0
+ORD0153,2026-11-17,Behala,Rice 5kg,Staples,1.0,320.0,33.0
+ORD0154,2026-11-16,Dum Dum,Onion 1kg,Vegetables,2.0,45.0,48.0
+ORD0155,2026-11-15,Salt Lake,Tea 500g,Beverages,1.0,240.0,36.0
+ORD0156,2026-11-13,Behala,Eggs 12,Dairy,3.0,90.0,60.0
+ORD0157,2026-11-16,Dum Dum,Potato 1kg,Vegetables,5.0,30.0,40.0
+ORD0158,2026-11-24,Dum Dum,Onion 1kg,Vegetables,3.0,45.0,40.0
+ORD0159,2026-11-09,Garia,Tea 500g,Beverages,3.0,240.0,32.0
+ORD0160,2026-11-24,Behala,Atta 5kg,Staples,3.0,260.0,25.0
+ORD0161,2026-11-07,Behala,Milk 1L,Dairy,4.0,66.0,35.0
+ORD0162,2026-11-04,Behala,Mustard Oil 1L,Staples,3.0,180.0,32.0
+ORD0163,2026-11-06,Garia,Potato 1kg,Vegetables,1.0,30.0,52.0
+ORD0164,2026-11-09,Salt Lake,Milk 1L,Dairy,1.0,66.0,53.0
+ORD0165,2026-11-23,Behala,Mustard Oil 1L,Staples,4.0,180.0,24.0
+ORD0167,2026-11-11,Behala,Tea 500g,Beverages,1.0,240.0,34.0
+ORD0168,2026-11-04,Salt Lake,Tea 500g,Beverages,4.0,240.0,49.0
+ORD0169,2026-11-19,Salt Lake,Atta 5kg,Staples,2.0,260.0,27.0
+ORD0170,2026-11-03,Behala,Mustard Oil 1L,Staples,1.0,180.0,53.0
+ORD0171,2026-11-20,Dum Dum,Onion 1kg,Vegetables,5.0,45.0,32.0
+ORD0172,2026-11-15,New Town,Onion 1kg,Vegetables,3.0,45.0,55.0
+ORD0173,2026-11-10,Dum Dum,Onion 1kg,Vegetables,5.0,45.0,21.0
+ORD0174,2026-11-25,Behala,Atta 5kg,Staples,2.0,260.0,34.0
+ORD0175,2026-11-06,Behala,Atta 5kg,Staples,2.0,260.0,53.0
+ORD0176,2026-11-06,Salt Lake,Atta 5kg,Staples,4.0,260.0,46.0
+ORD0177,2026-11-10,Salt Lake,Tea 500g,Beverages,2.0,240.0,36.0
+ORD0178,2026-11-23,New Town,Mustard Oil 1L,Staples,1.0,180.0,32.0
+ORD0179,2026-11-26,Dum Dum,Mustard Oil 1L,Staples,2.0,180.0,45.0
+ORD0180,2026-11-18,Behala,Atta 5kg,Staples,2.0,260.0,35.0
+ORD0181,2026-11-03,Salt Lake,Milk 1L,Dairy,2.0,66.0,36.0
+ORD0182,2026-11-15,Salt Lake,Mustard Oil 1L,Staples,4.0,180.0,37.0
+ORD0183,2026-11-09,Dum Dum,Onion 1kg,Vegetables,5.0,45.0,49.0
+ORD0185,2026-11-20,Garia,Potato 1kg,Vegetables,1.0,30.0,23.0
+ORD0186,2026-11-22,Dum Dum,Eggs 12,Dairy,5.0,90.0,19.0
+ORD0187,2026-11-19,Salt Lake,Mustard Oil 1L,Staples,2.0,180.0,48.0
+ORD0188,2026-11-30,Garia,Tea 500g,Beverages,2.0,240.0,55.0
+ORD0189,2026-11-21,New Town,Onion 1kg,Vegetables,1.0,45.0,48.0
+ORD0190,2026-11-14,Garia,Potato 1kg,Vegetables,3.0,30.0,60.0
+ORD0191,2026-11-28,Behala,Atta 5kg,Staples,3.0,260.0,44.0
+ORD0193,2026-11-03,Garia,Tea 500g,Beverages,3.0,240.0,38.0
+ORD0194,2026-11-25,New Town,Atta 5kg,Staples,5.0,260.0,18.0
+ORD0195,2026-11-14,Salt Lake,Tea 500g,Beverages,2.0,240.0,51.0
+ORD0196,2026-11-20,New Town,Potato 1kg,Vegetables,4.0,30.0,21.0
+ORD0197,2026-11-09,Dum Dum,Eggs 12,Dairy,2.0,90.0,36.0
+ORD0198,2026-11-29,New Town,Tea 500g,Beverages,1.0,240.0,19.0
+ORD0199,2026-11-23,Behala,Eggs 12,Dairy,3.0,90.0,53.0
+ORD0200,2026-11-18,New Town,Rice 5kg,Staples,1.0,320.0,32.0
