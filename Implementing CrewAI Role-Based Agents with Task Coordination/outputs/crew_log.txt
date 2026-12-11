@@ -1,0 +1,153 @@
+2026-12-11 09:29:59: task_name="extract_skills", task="Read this job description and list the 5 most important skills it asks for.
+Job description:
+Data Analyst (Fresher) - Retail Analytics, Bengaluru.
+Responsibilities: clean and analyse sales data, write SQL queries to pull reports,
+build dashboards in Power BI or Tableau, run basic statistical checks (averages,
+trends, A/B test results) and present findings to business teams.
+Requirements: strong SQL (joins, group by, window functions), advanced Excel
+(pivot tables, VLOOKUP/XLOOKUP), Python with pandas, one BI tool (Power BI or
+Tableau), basic statistics, clear communication.", agent="Job Market Analyst", status="started"
+2026-12-11 09:30:21: task_name="extract_skills", task="Read this job description and list the 5 most important skills it asks for.
+Job description:
+Data Analyst (Fresher) - Retail Analytics, Bengaluru.
+Responsibilities: clean and analyse sales data, write SQL queries to pull reports,
+build dashboards in Power BI or Tableau, run basic statistical checks (averages,
+trends, A/B test results) and present findings to business teams.
+Requirements: strong SQL (joins, group by, window functions), advanced Excel
+(pivot tables, VLOOKUP/XLOOKUP), Python with pandas, one BI tool (Power BI or
+Tableau), basic statistics, clear communication.", agent="Job Market Analyst", status="completed", output="Based on the job description, here are the 5 most important skills required for the Data Analyst (Fresher) position:
+
+1. **SQL**: Matters because it is a fundamental skill for data analysis, allowing the candidate to extract, manipulate, and analyze data from various sources.
+
+2. **Python with pandas**: Matters because it enables the candidate to efficiently handle and process large datasets, perform data cleaning and preprocessing, and perform advanced data analysis tasks.
+
+3. **Power BI or Tableau**: Matters because it is a key tool for building dashboards and visualizing data, allowing the candidate to effectively communicate insights and findings to business teams.
+
+4. **Basic statistics**: Matters because it provides a foundation for understanding data trends, patterns, and correlations, enabling the candidate to draw meaningful conclusions from data analysis.
+
+5. **Advanced Excel (pivot tables, VLOOKUP/XLOOKUP)**: Matters because it allows the candidate to efficiently manipulate and analyze data in Excel, which is often used to support and validate data analysis results."
+2026-12-11 09:30:21: task_name="find_skill_gaps", task="Compare the 5 skills from the previous step with this student profile and list her skill gaps.
+Profile:
+Riya, final-year student. Knows Python basics (loops, functions, lists),
+SQL basics (SELECT, WHERE, ORDER BY) and Excel (formulas, simple charts).
+Has not used pandas, window functions, pivot tables, Power BI or Tableau.
+Can study about 3 hours a day.", agent="Skill Gap Advisor", status="started"
+2026-12-11 09:30:55: task_name="find_skill_gaps", task="Compare the 5 skills from the previous step with this student profile and list her skill gaps.
+Profile:
+Riya, final-year student. Knows Python basics (loops, functions, lists),
+SQL basics (SELECT, WHERE, ORDER BY) and Excel (formulas, simple charts).
+Has not used pandas, window functions, pivot tables, Power BI or Tableau.
+Can study about 3 hours a day.", agent="Skill Gap Advisor", status="completed", output="**Skill Gap Analysis for Riya**
+
+| Skill | Current Level | Priority (High/Medium/Low) |
+| --- | --- | --- |
+| Power BI or Tableau | No experience | High |
+| Python with pandas | No experience | High |
+| Window functions | No experience | Medium |
+| Pivot tables | No experience | Medium |
+| Basic statistics | Basic understanding | Low |
+
+**Explanation:**
+
+1. **Power BI or Tableau**: Riya has no experience with Power BI or Tableau, which is a critical skill for building dashboards and visualizing data. Given her current level, this skill gap is of **High** priority.
+
+2. **Python with pandas**: Riya knows Python basics but has not used pandas, which is a crucial library for data manipulation and analysis. This skill gap is of **High** priority due to its importance in handling and processing large datasets.
+
+3. **Window functions**: Riya has not used window functions, which are essential for performing advanced data analysis tasks. This skill gap is of **Medium** priority, as it is an important but not as immediately critical skill.
+
+4. **Pivot tables**: Riya has no experience with pivot tables, which are a powerful tool for data analysis in Excel. This skill gap is of **Medium** priority, as it is an important skill for data manipulation but not as critical as some of the other skills.
+
+5. **Basic statistics**: Riya has a basic understanding of statistics, which is a good foundation for data analysis. However, this skill gap is of **Low** priority, as Riya already has a basic understanding of statistics, and this skill is not as critical as some of the other skills on the list."
+2026-12-11 09:30:55: task_name="build_study_plan", task="Using the skill gaps, write a day-wise 2-week (14 day) study plan for the student. She has about 3 hours a day.", agent="Study Plan Coach", status="started"
+2026-12-11 09:33:18: task_name="build_study_plan", task="Using the skill gaps, write a day-wise 2-week (14 day) study plan for the student. She has about 3 hours a day.", agent="Study Plan Coach", status="completed", output="**14-Day Study Plan for Riya**
+=====================================
+
+### Day 1: Power BI or Tableau Introduction
+
+* **Topic:** Introduction to Power BI or Tableau
+* **Practice Task:** Watch a 30-minute tutorial on Power BI or Tableau basics (e.g., Microsoft Learn's Power BI tutorial)
+* **Free Resource:** Microsoft Learn's Power BI tutorial: [https://docs.microsoft.com/en-us/power-bi/](https://docs.microsoft.com/en-us/power-bi/)
+
+### Day 2: Python Basics Review
+
+* **Topic:** Review of Python basics (data types, variables, control structures)
+* **Practice Task:** Complete Python basics exercises on LeetCode (e.g., "Two Sum" problem)
+* **Free Resource:** LeetCode's Python basics section: [https://leetcode.com/problemset/all/](https://leetcode.com/problemset/all/)
+
+### Day 3: Power BI or Tableau Basics
+
+* **Topic:** Power BI or Tableau basics (data visualization, dashboard creation)
+* **Practice Task:** Create a simple dashboard using Power BI or Tableau (e.g., a bar chart of exam scores)
+* **Free Resource:** Power BI's official tutorials: [https://docs.microsoft.com/en-us/power-bi/](https://docs.microsoft.com/en-us/power-bi/)
+
+### Day 4: Python with Pandas Basics
+
+* **Topic:** Introduction to pandas (data structures, data manipulation)
+* **Practice Task:** Complete pandas exercises on LeetCode (e.g., "Data Manipulation" problem)
+* **Free Resource:** pandas' official tutorials: [https://pandas.pydata.org/pandas-docs/stable/getting_started/intro.html](https://pandas.pydata.org/pandas-docs/stable/getting_started/intro.html)
+
+### Day 5: Window Functions Introduction
+
+* **Topic:** Introduction to window functions (e.g., SUM, AVG, MAX)
+* **Practice Task:** Watch a 30-minute tutorial on window functions (e.g., DataCamp's window functions course)
+* **Free Resource:** DataCamp's window functions course: [https://www.datacamp.com/tutorial/window-functions-python](https://www.datacamp.com/tutorial/window-functions-python)
+
+### Day 6: Pivot Tables Introduction
+
+* **Topic:** Introduction to pivot tables (e.g., Excel pivot table basics)
+* **Practice Task:** Create a simple pivot table in Excel (e.g., a pivot table of exam scores)
+* **Free Resource:** Excel's official tutorials: [https://www.excel-easy.com/pivot-table.html](https://www.excel-easy.com/pivot-table.html)
+
+### Day 7: Basic Statistics Review
+
+* **Topic:** Review of basic statistics (e.g., mean, median, mode)
+* **Practice Task:** Complete basic statistics exercises on Khan Academy (e.g., "Mean" problem)
+* **Free Resource:** Khan Academy's basic statistics section: [https://www.khanacademy.org/math/statistics-probability/](https://www.khanacademy.org/math/statistics-probability/)
+
+### Day 8: Power BI or Tableau Project
+
+* **Topic:** Work on a project using Power BI or Tableau (e.g., a dashboard of exam scores)
+* **Practice Task:** Create a dashboard using Power BI or Tableau (e.g., a bar chart of exam scores)
+* **Free Resource:** Power BI's official tutorials: [https://docs.microsoft.com/en-us/power-bi/](https://docs.microsoft.com/en-us/power-bi/)
+
+### Day 9: Python with Pandas Project
+
+* **Topic:** Work on a project using pandas (e.g., data manipulation and analysis)
+* **Practice Task:** Complete a pandas project (e.g., data cleaning and visualization)
+* **Free Resource:** pandas' official tutorials: [https://pandas.pydata.org/pandas-docs/stable/getting_started/intro.html](https://pandas.pydata.org/pandas-docs/stable/getting_started/intro.html)
+
+### Day 10: Window Functions Project
+
+* **Topic:** Work on a project using window functions (e.g., data analysis and visualization)
+* **Practice Task:** Complete a window functions project (e.g., data analysis using SUM and AVG)
+* **Free Resource:** DataCamp's window functions course: [https://www.datacamp.com/tutorial/window-functions-python](https://www.datacamp.com/tutorial/window-functions-python)
+
+### Day 11: Pivot Tables Project
+
+* **Topic:** Work on a project using pivot tables (e.g., data analysis and visualization)
+* **Practice Task:** Complete a pivot tables project (e.g., data analysis using pivot tables)
+* **Free Resource:** Excel's official tutorials: [https://www.excel-easy.com/pivot-table.html](https://www.excel-easy.com/pivot-table.html)
+
+### Day 12: Review and Practice
+
+* **Topic:** Review and practice all skills learned so far
+* **Practice Task:** Complete practice exercises on all skills learned so far
+* **Free Resource:** None
+
+### Day 13: Mock Interview
+
+* **Topic:** Mock interview to practice answering common interview questions
+* **Practice Task:** Participate in a mock interview with a friend or mentor
+* **Free Resource:** None
+
+### Day 14: Final Review and Practice
+
+* **Topic:** Final review and practice of all skills learned
+* **Practice Task:** Complete practice exercises on all skills learned so far
+* **Free Resource:** None
+
+### Interview Tips
+
+1. **Practice your story**: Be prepared to talk about your projects and experiences. Practice your story so that you can explain your work in a clear and concise manner.
+2. **Use the STAR method**: When answering behavioral interview questions, use the STAR method to structure your response. This will help you to provide a clear and concise answer that showcases your skills and experience.
+3. **Show enthusiasm and interest**: Demonstrate your enthusiasm and interest in the company and the role. Ask questions and show that you are genuinely interested in the position."
